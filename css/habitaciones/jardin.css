@@ -1,0 +1,14 @@
+[data-escena="jardin"] .jardin-punto { 
+  cursor: pointer; 
+  outline: none; 
+}
+[data-escena="jardin"] .jardin-punto:hover rect { 
+  fill: rgba(255, 255, 255, .1); 
+}
+[data-escena="jardin"] .jardin-punto:focus-visible rect {
+  fill: rgba(255, 255, 255, .12);
+  stroke: #ffc6e7;
+  stroke-width: 1;
+  stroke-dasharray: 3 2;
+}
+[data-escena="jardin"] .jardin-chispa { pointer-events: none; }

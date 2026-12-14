@@ -1,0 +1,55 @@
+<svg class="escenario" viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Jardín nocturno">
+  <defs>
+    <pattern id="jardin-pasto" width="24" height="16" patternUnits="userSpaceOnUse">
+      <rect width="24" height="16" fill="#609d85"/>
+      <path d="M3 11h2v-2h1v3H3zm14-6h2V3h1v3h-3z" fill="#80bfa0"/>
+    </pattern>
+    <symbol id="jardin-flor" viewBox="0 0 7 12">
+      <path d="M3 5h1v7H3z" fill="#3f795e"/>
+      <path d="M2 0h3v2h2v3H5v2H2V5H0V2h2z" fill="#ffc2d6"/>
+      <rect x="3" y="3" width="1" height="1" fill="#ffe66d"/>
+    </symbol>
+  </defs>
+  <rect width="320" height="180" fill="#2b2f6b"/>
+  <g fill="#fffbe0">
+    <rect x="19" y="17" width="2" height="2"/><rect x="53" y="30" width="1" height="1"/>
+    <rect x="96" y="13" width="2" height="2"/><rect x="145" y="25" width="1" height="1"/>
+    <rect x="208" y="15" width="2" height="2"/><rect x="289" y="23" width="2" height="2"/>
+  </g>
+  <path d="M258 14h10v3h3v10h-3v3h-10v-3h-3V17h3z" fill="#ffe6a0"/>
+  <path d="M264 13h7v14h-7v-3h-2v-8h2z" fill="#2b2f6b"/>
+  <path d="M0 90V73h20V62h24v9h19v20h28V72h26V61h26v12h22v18h24V70h30V58h24v15h22v18h22V70h33v20z" fill="#385e63"/>
+  <rect y="91" width="320" height="89" fill="url(#jardin-pasto)"/>
+  <path d="M133 180l22-60h35l45 60z" fill="#e6bf99"/>
+  <path d="M143 180l19-55h23l39 55z" fill="#f4d8ad"/>
+  <rect x="20" y="47" width="48" height="72" fill="#3b2a5a"/>
+  <rect x="23" y="50" width="42" height="66" fill="#fff6e6"/>
+  <rect x="27" y="54" width="34" height="62" fill="#a8e6cf"/>
+  <rect x="31" y="58" width="26" height="22" fill="#5266a0"/>
+  <rect x="46" y="58" width="2" height="22" fill="#fff6e6"/>
+  <rect x="31" y="68" width="26" height="2" fill="#fff6e6"/>
+  <rect x="53" y="91" width="4" height="4" fill="#ffe66d"/>
+  <g fill="#3b2a5a"><rect x="202" y="101" width="64" height="6"/><rect x="207" y="106" width="6" height="18"/><rect x="255" y="106" width="6" height="18"/><rect x="205" y="85" width="58" height="17"/></g>
+  <g fill="#d9a066"><rect x="204" y="102" width="60" height="3"/><rect x="209" y="107" width="2" height="15"/><rect x="257" y="107" width="2" height="15"/><rect x="207" y="87" width="54" height="5"/><rect x="207" y="95" width="54" height="5"/></g>
+  <g><use href="#jardin-flor" x="78" y="113" width="7" height="12"/><use href="#jardin-flor" x="98" y="135" width="7" height="12"/><use href="#jardin-flor" x="42" y="147" width="7" height="12"/><use href="#jardin-flor" x="272" y="132" width="7" height="12"/><use href="#jardin-flor" x="292" y="154" width="7" height="12"/><use href="#jardin-flor" x="248" y="155" width="7" height="12"/></g>
+  <g class="jardin-punto" data-objeto="cielo" role="button" tabindex="0" aria-label="Cielo estrellado">
+    <rect x="0" y="0" width="320" height="44" fill="transparent"/>
+    <path class="jardin-chispa" d="M149 8h2v3h3v2h-3v3h-2v-3h-3v-2h3z" fill="#fffbe0"/>
+  </g>
+  <g class="jardin-punto" data-objeto="pasto" role="button" tabindex="0" aria-label="Pasto">
+    <rect x="0" y="127" width="130" height="53" fill="transparent"/>
+    <path class="jardin-chispa" d="M110 143h2v3h3v2h-3v3h-2v-3h-3v-2h3z" fill="#fffbe0"/>
+  </g>
+  <g class="jardin-punto" data-objeto="banca" role="button" tabindex="0" aria-label="Banca">
+    <rect x="198" y="82" width="72" height="46" fill="transparent"/>
+    <path class="jardin-chispa" d="M233 73h2v3h3v2h-3v3h-2v-3h-3v-2h3z" fill="#fffbe0"/>
+  </g>
+  <g class="jardin-punto jardin-salida" data-objeto="biblioteca" role="button" tabindex="0" aria-label="Ir a la biblioteca" hidden="">
+    <rect x="269" y="73" width="50" height="49" fill="transparent"/>
+    <path d="M278 86h22v-6l12 10-12 10v-6h-22z" fill="#ffe66d" stroke="#3b2a5a" stroke-width="2"/>
+  </g>
+  <g class="jardin-punto jardin-regreso" role="button" tabindex="0" aria-label="Volver al dormitorio">
+    <rect x="17" y="44" width="54" height="76" fill="transparent"/>
+    <path d="M36 100h10v-4l-8-6-8 6v4z" fill="#ffe66d" stroke="#3b2a5a" stroke-width="1"/>
+  </g>
+</svg>

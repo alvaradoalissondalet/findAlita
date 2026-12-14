@@ -1,0 +1,348 @@
+:root {
+  color-scheme: light;
+  --ink: #fff8ff;
+  --muted: #ded2f0;
+  --lilac: #d9c2ff;
+  --lilac-dark: #f0cfff;
+  --sage: #b8c9d8;
+  --sage-dark: #d7c7f2;
+  --butter: #f5d6ff;
+  --rose: #ffc6e7;
+  --cream: #fdf5ff;
+  --paper: #17152f;
+  --outline: #40315f;
+  font-family: 'Annie Use Your Telescope', cursive;
+}
+* { box-sizing: border-box; }
+html { min-height: 100%; background: #17152f; }
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: var(--ink);
+  background-color: #17152f;
+  background-image:
+    radial-gradient(ellipse at 50% 115%, rgba(117, 83, 166, .42) 0%, rgba(69, 55, 119, .24) 34%, transparent 66%),
+    radial-gradient(ellipse at 16% 10%, rgba(114, 91, 171, .28) 0%, transparent 44%),
+    radial-gradient(ellipse at 85% 25%, rgba(92, 80, 153, .24) 0%, transparent 42%),
+    radial-gradient(2px 2px at 8% 22%, #fff7d6 98%, transparent),
+    radial-gradient(1.5px 1.5px at 18% 72%, #f5d9ff 98%, transparent),
+    radial-gradient(2px 2px at 27% 15%, #ffffff 98%, transparent),
+    radial-gradient(1px 1px at 36% 83%, #d8c7ff 98%, transparent),
+    radial-gradient(2px 2px at 45% 27%, #fff7d6 98%, transparent),
+    radial-gradient(1.5px 1.5px at 55% 9%, #ffffff 98%, transparent),
+    radial-gradient(2px 2px at 64% 70%, #f5d9ff 98%, transparent),
+    radial-gradient(1px 1px at 72% 36%, #fff7d6 98%, transparent),
+    radial-gradient(2px 2px at 83% 79%, #ffffff 98%, transparent),
+    radial-gradient(1.5px 1.5px at 92% 18%, #e4d5ff 98%, transparent),
+    radial-gradient(1px 1px at 94% 57%, #fff7d6 98%, transparent),
+    radial-gradient(1px 1px at 5% 91%, #ffffff 98%, transparent);
+  overflow-x: hidden;
+}
+
+button { 
+  font: inherit; 
+  -webkit-tap-highlight-color: transparent; 
+}
+button:focus-visible { 
+  outline: 3px dashed var(--rose); 
+  outline-offset: 5px; }
+.page-shell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100svh;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 28px 22px 20px;
+  isolation: isolate;
+}
+.hero { 
+  display: grid; 
+  place-items: center; 
+  flex: 1; width: 100%; 
+  text-align: center; 
+  padding: 20px 0 30px; }
+.hero-copy { 
+  width: min(100%, 700px); 
+  margin: 0 auto; 
+}
+.eyebrow { 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  gap: 12px; 
+  margin: 0 0 24px; 
+  color: #e1d0ff; 
+  font-size: .85rem; 
+  font-weight: 800; 
+  letter-spacing: .15em; 
+}
+.eyebrow span { 
+  color: var(--rose); 
+  font-size: 1rem; 
+}
+h1 { 
+  position: relative; 
+  width: fit-content; 
+  margin: 0 auto; 
+  font-family: 'Bellota', cursive; 
+  font-size: clamp(4.8rem, 11vw, 8.7rem); 
+  font-weight: 700; 
+  letter-spacing: -.065em; 
+  line-height: .92; 
+  color: #fff8ff; 
+  text-shadow: 0 0 24px rgba(216, 185, 255, .18); 
+}
+h1 > span:first-child { 
+  display: block; 
+  padding-top: 12px; 
+  color: #e0c8ff; 
+}
+.title-heart { 
+  position: absolute; 
+  top: -18px; 
+  right: -37px; 
+  color: #ffcaed; 
+  font-family: 'Annie Use Your Telescope', cursive; font-size: clamp(2rem, 4vw, 3rem); 
+  transform: rotate(14deg); 
+}
+.subtitle { 
+  margin: 30px 0 10px; 
+  font-family: 'Annie Use Your Telescope', cursive; 
+  font-size: clamp(1.25rem, 2.4vw, 1.65rem); 
+  font-weight: 600; 
+  line-height: 1.65; 
+}
+.supporting-copy { 
+  max-width: 420px; 
+  margin: 0 auto 29px; 
+  color: var(--muted); 
+  font-size: 1.2rem; 
+  line-height: 1.7; 
+}
+.start-button { 
+  display: inline-flex; 
+  align-items: center; 
+  justify-content: center; 
+  min-width: 190px; 
+  min-height: 59px; 
+  padding: 13px 32px; 
+  border: 2px solid var(--outline); 
+  border-radius: 16px; 
+  background: #e2caff; 
+  box-shadow: 0 6px 0 #40315f, 0 0 28px rgba(209, 173, 255, .2); 
+  color: #302447; 
+  font-weight: 800; 
+  font-size: 1.25rem; 
+  cursor: pointer; 
+  transition: transform .15s ease, box-shadow .15s ease, background .15s ease; 
+}
+.start-button:hover { 
+  transform: translateY(-2px); 
+  background: #f0dcff; 
+  box-shadow: 0 8px 0 #40315f, 0 0 34px rgba(209, 173, 255, .28); 
+}
+.start-button:active { 
+  transform: translateY(4px); 
+  box-shadow: 0 2px 0 var(--outline); 
+}
+.start-hint { 
+  margin: 20px 0 0; 
+  color: #d9c9f0; 
+  font-family: 'Annie Use Your Telescope', cursive; 
+  font-size: .95rem; 
+}
+.footer { 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  gap: 14px; 
+  color: #d9c9f0; 
+  font-family: 'Annie Use Your Telescope', cursive; 
+  font-size: .92rem; 
+  font-weight: 600; 
+  letter-spacing: .02em; 
+}
+.footer p { 
+  margin: 0; 
+  white-space: nowrap; 
+}
+.footer p span { 
+  color: #ffcaed; 
+  font-size: 1.1rem; 
+}
+.footer-line { 
+  width: min(10vw, 95px); 
+  height: 1px; 
+  background: rgba(217, 194, 255, .45); 
+}
+.notice-backdrop { 
+  position: fixed; 
+  z-index: 30; 
+  inset: 0; 
+  display: grid; 
+  place-items: center; 
+  padding: 20px; 
+  background: rgba(13, 10, 32, .66); 
+  backdrop-filter: blur(7px); 
+}
+.notice-backdrop[hidden] { 
+  display: none; 
+}
+.start-notice { 
+  position: relative; 
+  width: min(100%, 420px); 
+  padding: 34px 28px 28px; 
+  border: 2px solid var(--outline); 
+  border-radius: 25px; 
+  background: #272044; 
+  color: #fff8ff; 
+  box-shadow: 7px 7px 0 #100d24; 
+  text-align: center; 
+  animation: pop-in .22s ease-out both; 
+}
+.notice-heart { 
+  display: grid; 
+  place-items: center; 
+  width: 54px; 
+  height: 54px; 
+  margin: 0 auto 16px; 
+  border: 2px solid var(--outline); 
+  border-radius: 17px; 
+  background: #d9c2ff; 
+  box-shadow: 3px 3px 0 #100d24; 
+  color: #302447; 
+  font-size: 1.8rem; 
+}
+.start-notice .eyebrow { 
+  margin-bottom: 10px; 
+  font-size: .78rem; 
+}
+.start-notice h2 { 
+  margin: 0 0 12px; 
+  font-family: 'Bellota', 
+  cursive; 
+  font-size: 2rem; 
+}
+.start-notice > p:not(.eyebrow) { 
+  color: #ded2f0; 
+  font-size: 1.15rem; 
+  line-height: 1.65; 
+}
+.start-button--small { 
+  min-width: auto; 
+  min-height: 48px; 
+  margin-top: 9px; 
+  padding: 10px 18px; 
+  border-radius: 14px; 
+  font-size: 1.1rem; 
+}
+@keyframes pop-in { 
+  from { 
+    opacity: 0; 
+    transform: translateY(8px) scale(.97); 
+  } 
+  to { 
+    opacity: 1; 
+    transform: translateY(0) scale(1); 
+  } 
+}
+@media (max-width: 620px) {
+  .page-shell { 
+    padding: 22px 20px 16px; 
+  }
+  .hero { 
+    padding: 15px 0 25px; 
+  }
+  .eyebrow { 
+    gap: 8px; 
+    margin-bottom: 25px; 
+    font-size: .72rem; 
+    letter-spacing: .11em; 
+  }
+  h1 { 
+    font-size: clamp(4.2rem, 17vw, 6rem); 
+  }
+  .title-heart { 
+    top: -14px; 
+    right: -25px; 
+  }
+  .subtitle { 
+    margin-top: 27px; 
+    font-size: 1.2rem; 
+  }
+  .supporting-copy { 
+    max-width: 315px; 
+    margin-bottom: 25px; 
+    font-size: 1.05rem; 
+  }
+  .start-button { 
+    min-width: 174px; 
+    min-height: 54px; 
+  }
+  .start-hint { 
+    margin-top: 17px; 
+    font-size: .82rem; 
+  }
+  .footer { 
+    gap: 9px; 
+    font-size: .82rem; 
+  }
+  .footer-line { 
+    width: 30px; 
+  }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  .page-shell { 
+    min-height: 100svh; 
+    padding: 12px 22px 9px; 
+  }
+  .hero { 
+    padding: 7px 0 12px; 
+  }
+  .eyebrow { 
+    margin-bottom: 8px; 
+    font-size: .65rem; 
+  }
+  h1 { 
+    font-size: clamp(3rem, 14vh, 5rem); 
+  }
+  .title-heart { 
+    top: -7px; 
+    right: -24px; 
+  }
+  .subtitle { 
+    margin: 10px 0 4px; 
+    font-size: clamp(.95rem, 3.4vh, 1.2rem); 
+    line-height: 1.35; 
+  }
+  .supporting-copy { 
+    margin-bottom: 10px; 
+    font-size: clamp(.8rem, 2.4vh, .95rem); 
+  }
+  .start-button { 
+    min-width: 145px; 
+    min-height: 39px; 
+    padding: 7px 18px; 
+    border-radius: 12px; 
+    font-size: .95rem; 
+    box-shadow: 0 4px 0 var(--outline); 
+  }
+  .start-hint { 
+    margin-top: 8px; 
+    font-size: .7rem; 
+  }
+  .footer { 
+    font-size: .72rem; 
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+   *, *::before, *::after { 
+    animation-duration: .01ms !important; 
+    animation-iteration-count: 1 !important; 
+    scroll-behavior: auto !important; 
+    transition-duration: .01ms !important; 
+  } 
+}

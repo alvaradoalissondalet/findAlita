@@ -1,0 +1,64 @@
+.biblioteca-punto { 
+    cursor: pointer; outline: none; 
+}
+.biblioteca-punto .chispa { 
+    fill: #ffe66d; 
+}
+.biblioteca-punto.brillo, .biblioteca-punto.destello { 
+    filter: brightness(1.3) drop-shadow(0 0 3px #fff4b3); 
+}
+.biblioteca-punto.descubierta .chispa { 
+    fill: #a8e6cf; 
+}
+.biblioteca-punto:focus-visible .zona { 
+    stroke: #fff8ff; 
+    stroke-width: 2; 
+    stroke-dasharray: 3 2; 
+}
+.candado-fondo { 
+    position: absolute; 
+    inset: 0; 
+    display: grid; 
+    place-items: center; 
+    background: #17152fcc; 
+    z-index: 10; 
+}
+.candado { 
+    width: min(86%, 440px); 
+    max-height: 94%; 
+    overflow: auto; 
+    padding: 2cqh 3cqw; 
+    border: 2px solid var(--outline); 
+    border-radius: 16px; 
+    background: var(--panel); 
+    text-align: center; 
+    font-family: 'Annie Use Your Telescope', 
+    cursive; 
+}
+.candado p { 
+    margin: 0 0 1cqh; 
+}
+.candado label { 
+    display: block; 
+    font: 600 clamp(12px, 1.7cqw, 16px) 'Annie Use Your Telescope', cursive; 
+}
+.candado input { 
+    width: 8em; 
+    max-width: 100%; 
+    margin: 1cqh 0; 
+    padding: .2em; border: 2px solid var(--lilac); 
+    border-radius: 8px; 
+    font: 700 clamp(18px, 3cqw, 28px) 'Annie Use Your Telescope', cursive; 
+    text-align: center; 
+    letter-spacing: .25em; 
+    text-transform: uppercase; 
+}
+.candado .candado-error { 
+    color: var(--rose); 
+    font-size: clamp(12px, 1.8cqw, 17px); 
+}
+.candado-acciones { 
+    display: flex; 
+    justify-content: center; 
+    gap: 1cqw; 
+}

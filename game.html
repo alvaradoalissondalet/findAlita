@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#17152f">
+  <title>Find Alita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Annie+Use+Your+Telescope&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/game.css">
+  <script type="module" src="game/main.js"></script>
+</head>
+<body>
+  <main id="juego" class="juego" aria-label="Find Alita">
+    <div id="escena" class="escena"></div>
+
+    <div id="dialogo-fondo" class="dialogo-fondo" hidden></div>
+    <div id="dialogo" class="dialogo" role="status" hidden>
+      <p id="dialogo-texto" class="dialogo__texto" aria-hidden="true"></p>
+      <span id="dialogo-lector" class="solo-lector"></span>
+      <span id="dialogo-siguiente" class="dialogo__siguiente" aria-hidden="true" hidden>▼</span>
+      <div id="dialogo-opciones" class="dialogo__opciones" role="group" aria-label="Opciones" hidden></div>
+    </div>
+
+    <div id="aviso" class="aviso" role="status" hidden></div>
+    <div id="fundido" class="fundido activo"></div>
+  </main>
+
+  <div class="girar" role="alert">
+    <div class="girar__telefono" aria-hidden="true"></div>
+    <p>gira tu celular para jugar <span aria-hidden="true">♡</span></p>
+  </div>
+
+  <noscript><p class="aviso-local" style="display:block">Este juego necesita JavaScript activado ♡</p></noscript>
+
+  <!-- Abrir el archivo con doble clic (file://) no funciona: hace falta un servidor -->
+  <div id="aviso-local" class="aviso-local" hidden>
+    <p><strong>Casi listo ♡</strong></p>
+    <p>Para probar el juego en tu compu ábrelo con un servidor local: en VS Code usa <em>Live Server</em>, o en la carpeta del proyecto ejecuta <code>python -m http.server</code> y entra a <code>localhost:8000/game.html</code>.</p>
+    <p>Ya publicado en Netlify funciona normal.</p>
+  </div>
+  <script>
+    if (location.protocol === "file:") document.getElementById("aviso-local").hidden = false;
+  </script>
+</body>
+</html>
